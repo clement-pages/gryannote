@@ -23,7 +23,7 @@
     "./package.json": "./package.json"
   },
   "devDependencies": {
-    "@gradio/preview": "^0.10.2",
+    "@gradio/preview": "^0.17.1",
     "vite-plugin-commonjs": "^0.10.4"
   },
   "peerDependencies": {
