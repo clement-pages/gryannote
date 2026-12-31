@@ -20,6 +20,6 @@
     "@gradio/utils": "0.3.0"
   },
   "devDependencies": {
-    "@gradio/preview": "^0.10.0"
+    "@gradio/preview": "^0.17.1"
   }
 }
